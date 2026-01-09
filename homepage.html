@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HOME</title>
+
+    <link rel="stylesheet" href="homepage.css">
+
+    <style>
+        body {
+            background-color: rgb(233, 235, 168);
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        nav {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .photo img {
+            display: block;
+            margin: auto;
+            border: 5px solid blanchedalmond;
+            width: 90%;
+        }
+
+        /* 🔥 CLOCK STYLE (RIGHT BOTTOM + HOVER) */
+        .clock {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #000;
+            color: #00ffd5;
+            padding: 12px 25px;
+            font-size: 22px;
+            border-radius: 12px;
+            letter-spacing: 3px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 999;
+        }
+
+        .clock:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 0 20px #00ffd5;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <marquee behavior="scroll" direction="left" scrollamount="10" loop="infinite">
+        <h1>HI EVERYONE!!</h1>
+    </marquee>
+</header>
+
+
+
+<nav>
+    <a href="homepage.html">HOME</a>
+    <a href="biodata.html">BIODATA</a>
+    <a href="family.html">FAMILY</a>
+    <a href="interest.html">INTEREST</a>
+    <a href="friends.html">FRIENDS</a>
+    <a href="contact.html">CONTACT</a>
+</nav>
+
+<div class="photo">
+    <img src="image/homepage.jpg" alt="Homepage Image">
+</div>
+
+<!-- ⏰ DIGITAL CLOCK -->
+<div class="clock" id="clock">00:00:00</div>
+
+<!-- CLOCK SCRIPT -->
+<script>
+    function updateClock() {
+        const now = new Date();
+
+        let hours = now.getHours();
+        let minutes = now.getMinutes();
+        let seconds = now.getSeconds();
+
+        hours = hours < 10 ? "0" + hours : hours;
+        minutes = minutes < 10 ? "0" + minutes : minutes;
+        seconds = seconds < 10 ? "0" + seconds : seconds;
+
+        document.getElementById("clock").innerHTML =
+            hours + ":" + minutes + ":" + seconds;
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+</script>
+
+</body>
+</html>
+
+
+

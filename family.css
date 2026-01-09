@@ -1,0 +1,150 @@
+*/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+    background: #e0b6f8;
+}
+
+/* HEADER CONTAINER */
+.container1 {
+    padding: 25px;
+    background: #410505;
+    margin-top: 20px;
+    min-height: 100px;
+    text-align: center;
+}
+
+/* HEADER TEXT */
+.header-text {
+    font-weight: 700;
+    font-size: 40px;
+    color: antiquewhite;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+    background: #ebf5d5;
+}
+
+.navbar a {
+    text-decoration: underline;
+    color: #333;
+    font-size: 15px;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px;
+    background-color: rgb(138, 58, 170);
+    gap: 40px;
+}
+
+/* HERO TEXT */
+.hero-text {
+    max-width: 450px;
+}
+
+.hero-text h1 {
+    font-size: 64px;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.family-text {
+    color: #aef059;
+    font-weight: 700;
+}
+
+.hero-text p {
+    margin: 25px 0;
+    color: #e9dada;
+    font-size: 15px;
+}
+
+/* LOVE ICON */
+.love-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.love-text {
+    font-size: 100px;
+    font-weight: 800;
+    color: #c2247b;
+}
+
+.heart {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    background: rgb(151, 33, 52);
+    transform: rotate(-45deg);
+    animation: pulse 2s infinite;
+    margin-left: 20px;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: rgb(151, 33, 52);
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -40px;
+    left: 0;
+}
+
+.heart::after {
+    left: 40px;
+    top: 0;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1) rotate(-45deg); }
+    50% { transform: scale(1.2) rotate(-45deg); }
+    100% { transform: scale(1) rotate(-45deg); }
+}
+
+/* HERO IMAGE */
+.hero-image {
+    background: #402868;
+    padding: 40px;
+    border-radius: 40px;
+}
+
+.hero-image img {
+    max-width: 500px;
+    width: 100%;
+}
+
+/* AUDIO */
+.audio-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* HISTORY */
+.history {
+    padding: 100px;
+    background-color: rgb(189, 202, 168);
+    border-radius: 10%;
+}
